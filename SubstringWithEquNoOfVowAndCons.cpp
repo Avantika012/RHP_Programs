@@ -1,7 +1,5 @@
 #include <bits/stdc++.h>
 using namespace std;
-
-
 bool isvow(char c) {
     c = tolower(c);
     return c=='a' || c=='e' || c=='i' || c=='o' || c=='u';
